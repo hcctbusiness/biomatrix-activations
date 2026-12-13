@@ -1,0 +1,29 @@
+{
+  "entries": [
+    {
+      "e": "",
+      "h": "b715e6330b49a1cfaecf7b56831d4a445cc6e463dff25660d4d7a393261fdcfd",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "b8a82ff7e8f62ac995886d9fc8620937dd27e5d13526de63f5f5f1442c764dc5",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "A",
+      "x": 0
+    }
+  ],
+  "format": "hcct-registry-shard/2",
+  "key_id": "hcct-erp-registry-2026-12",
+  "prefix": "b",
+  "product": "erp",
+  "registry_version": 1,
+  "signature": "A_SqSb0TgPDB577DbrPwkC_MZ5u37XYuVcYCk3SS6nEV7jDMQH_gb329W7CLCEkYoICBxpdqZQGOqM-SQ94JjA",
+  "version": 1
+}
