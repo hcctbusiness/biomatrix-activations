@@ -4,7 +4,7 @@
   "key_id": "hcct-erp-registry-2026-12",
   "prefix": "f",
   "product": "erp",
-  "registry_version": 1,
-  "signature": "vvg1URo_dqGWECc99wbJpnxSDEr1WIzN9AwUf5avqAUfp3bAKh9XKZtn6xiNAJ5Y-q4hccOgxLbX4Dcn2uJsHQ",
-  "version": 1
+  "registry_version": 2,
+  "signature": "vWEsUN37cVEX92IxB6V5hoGXsCULOeNs_4AgljL3ejZt6I3YNSO6BBfxGq9atXIY6A8w206gmzohKdEsmx0RIA",
+  "version": 2
 }
