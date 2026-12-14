@@ -1,10 +1,524 @@
 {
-  "entries": [],
+  "entries": [
+    {
+      "e": "",
+      "h": "f00164b1f1bad5e3ff44d0eb968afd8794ec01d8e63b1eb57338249d2447acb0",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "A",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "f00516cccccb24054fdce2d23132d44ceecd4fdb969eed3c0b1b4fdb0289c73d",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f01023275d32abab42f2dc3e34be4be8814fd9136d22047de99f452374926453",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "A",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f089c4e239235c7a776d393bc77683a7ba3655603c5a811518d2688cc43b698e",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "f0ca00d47fb697820bb20c7a1c03c1bf43d818964595891e9a21cf605d6d771a",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f0e8e82eee189c5d86ca6314e1ee354fc58c1ed110bef794eee5c42372aa4fe4",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "A",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "f1cd1c2a0568450f4e4ae5edc2737c01b4c86e160b70b5d00b335cca02b45f16",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "f1f04885aaf5f0cc6a57d8e16ff7f3c186390ef5457e36446317e2a1d116b877",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f1f5390a80358609a747d68f1f54faf67fbc48de0d59882cd9338d20d159400d",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "A",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f21e6e7e636aac7d80497fac8f20a150fd395c3787fe57c1a69837a845413f6b",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "A",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f264e1f546b770d8775c0125587832a807b9da03dbfaf34348189abde47afdbb",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f298e5a6adf116c56ae882885548c0f28c776efe20c636dabb8079e675611ed6",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "A",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f2b6971623ab2683e0a82ee7b353c54a898652a6d9fccf1b225f3b56a1ef11a1",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f33b80c0d91052df25c43f0a05a1543d173a8dba90f07c4c4931e1b5909c5835",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "B",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f352ca06f3431644cb354d74ca59261913b57c04f1036dc0b948421dc10985d3",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "A",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f439c84ccc2d99580bc30a6f4c2706eb8d7da20fade04dea080e23688b7c5581",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f43eeb3a769b09688d78d7824b23d35fa5e66f6205e6c582654afc1d5eb988dc",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "B",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "f47daf59f429f398734d0f7f4400fb36c37da403fcb5e99f52dbdb51109ee1c0",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "f4fe2ddadf95001de49bd0f96220690a86c603308d7744c64140d05e47c1378c",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "f548ffef7bc5cf163b2b688c2a65057d958c9c7ed298b9ee8510d85ceffa54e2",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f5695feeab932148d0714945aade982498f0f1fca57c6346826c7174091609a5",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "A",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "f5bbc7ea0975045abf597ebb1f9f2c81fe719b3d52d0df5e076f9eebb1ada246",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f5e0ab18930bcb0c5d1acd13cf5e87c5a710ee26b3a6c659199d3d4788a30e8c",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "B",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f5e1a5de088d048e49663749e6bb37c51b12fcf7acac21f932bdd711d16cda83",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f6bf7a7e675006c68b0920476ce672f10e3a254129616ca8617d4946c3180e70",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "B",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f6c8842dee6c5cfe916f567898cb1b3bba41a95352a11b1e84471ae02d11d40d",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f6ec350ae97d53d74c6ab346d9504eede3318f1792637fbd8022b6814ffee62e",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "B",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "f79ccd3fee988ff5c28c7d0aef564a507476f3af58355b135f5d01c79cb1c6d9",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f7e5c4162411dbdda2bee54f09a40c476630052c3bfe2dd00b7e6814cc693325",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "A",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f7eace8388f8e3bed870e6df12695946599364fafb91f646b5ce1aa6484dfea5",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "B",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "f7f23f0d383c899f8b7e449d2ec55c19222b683b40008095e3513e0414be4fd4",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "f803845065ff20280e20f59d68cc8c07a585b56aaf1b76b4fbec0fd98202dada",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "f84f677b3e78376efcdbbe7feb03ec44474b01a8465d2086bdec06b134a836a1",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f8882b7ec9b566886f816a6062a43e55a09efdf2b6d5063c74d3c3aea9ed1343",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "A",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f8eae58769601d7ebe892ea2f282a421aa1cababddfe6c30ef21dc20d294ceed",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f9048bd0003394183a928be62f5341a866667ec43becec433ec493ef97617616",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "A",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "f9107850e523b5ebec33063dd64291651c1a315e8dd5f227053cf72a108fcddb",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "f9758ae36a4282ce7118fc4c1da640984bbd77d1210629937e914069397ebd69",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "f97ca91ae4e2a277a4d1b4ff09665bd51b76dc9d060d8374e8f49334b65b7244",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "f993589c3426a2d67bd4df84bcd4ba05eb11f52b50aab3664f5b83d6ecb5f055",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f9a932658a2769c1a149b99adb9a7d9ae14256983f1f644d121bf463c270d867",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "f9fbeb426265d1ec9b9da45918b25a7e7fd6697ee31803d8e557f86d6dcc6862",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "fa336dd742a3927659c5c27c233871c1b4547ed635af5e5cfd604ce97cefa831",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "fa681eddf90fc51d4d1e94a11a0aa6b809de2fcb31d0591b7a1888214b344441",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "fb38ccb4ee5d3d3600ab5f9eb391bc792a8d5eb14e6a33ea6eaf529bd324a0bf",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "fb5d582bfddb7e89e794cdb76db5d8ef71fe83a5f7e57bbb66bc184ddf5ad699",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "fbd5b8e42b16ce880af505c4dca2bbf4d02bff5413be23d90a36e5cf2389a95c",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "fc54fed31f98bbd5d038eba0667d166a95443a9d8ed22d6837e083bc1e1ae222",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "fca44c69af13155f3674c55998d3c2238feaa677ea0f23c6265590cedda25d13",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "B",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "fcaaa37b340fb586fcf8db558dd4c3e81b30196b952af6b743f3913830180884",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "B",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "fd1379cf26d4b14614c6b9e4e19445083312b2e5cc2e2c34b570cf7949720cd3",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "B",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "fd2c4047ef2e0284fe7eeb48b7f77d793600687c0e10e5cf76a3680436402f9c",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "fdfdb29550b628b9cee413816275217030af65e4ee797acae68fcf6a4ea8858c",
+      "m": "",
+      "n": null,
+      "s": "r",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "fe711cc2b2f2c5b76028e4572107599d6cb6d2885b6e599e6da0f915059cd3d8",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "B",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "fe75831902e851b4112e5dec2a25b15153593c96261ff0710fbf5bcc57fce463",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "C",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "ff03b76dfab819d61d2848a2a4fe425d7258870f77e60d9c6dbd141aeec026bf",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "A",
+      "x": 0
+    },
+    {
+      "e": "",
+      "h": "ffbe0b95668f441f03ab036aae5294683be5286a6c8b433ceebd8e5f3f75e63e",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "B",
+      "x": 0
+    }
+  ],
   "format": "hcct-registry-shard/2",
   "key_id": "hcct-erp-registry-2026-12",
   "prefix": "f",
   "product": "erp",
-  "registry_version": 2,
-  "signature": "vWEsUN37cVEX92IxB6V5hoGXsCULOeNs_4AgljL3ejZt6I3YNSO6BBfxGq9atXIY6A8w206gmzohKdEsmx0RIA",
-  "version": 2
+  "registry_version": 3,
+  "signature": "Fi9w189PtYGLuQfGkT69BlFSxFhO4x0qW-_MMlEgrHV0ARiE_0XPApfsvRoFCUimAlhTpBnW76CyZkHZQx0yLw",
+  "version": 3
 }

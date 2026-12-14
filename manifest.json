@@ -1,12 +1,12 @@
 {
   "expires_at": "2026-12-28",
   "format": "hcct-registry-manifest/2",
-  "generated_at": "2026-12-14T01:22:15Z",
+  "generated_at": "2026-12-14T08:54:38Z",
   "issued_at": "2026-12-14",
   "key_id": "hcct-erp-registry-2026-12",
   "prefix_len": 1,
   "product": "erp",
-  "signature": "Ggdspb402ilKRObKAPYcR0V-HJH9dc3_z19Cfkrr_MJSy82y6tyqX_k6AxQsrHQxb-2RBnZPFT3egY1uksuy7A",
-  "total_entries": 5,
-  "version": 2
+  "signature": "-UC--tGG2NdC7wNRTh8voarTP1TafmdIKhWMys5luE1KHDWHk11ac1kqWKxVlnXeEp_iPLcwrD2D-iVQgeqiSw",
+  "total_entries": 1024,
+  "version": 3
 }
